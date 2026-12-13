@@ -14,14 +14,14 @@ window.STABIL = {
   RATT: "Rätt!",
   FEL1: "Nästan. Tryck på två hörn i samma ruta.",
   FEL2: "Titta noga. Rätt ruta pulserar nu.",
-  VIKER: "Rutan utan snedstreck viker sig. Sätt ett snedstreck där.",
+  VIKER: "En ruta utan snedstreck kan vika sig. Sätt ett snedstreck där.",
   NIVA_KLAR: "Snyggt! Nu går vi vidare till nästa nivå.",
   ALLA_KLARA: "Alla nivåer är klara!",
   SLUT_RAD: "Du vet varför en triangel står stadigt.",
   LGR22: "Hur hållfasta och stabila konstruktioner är uppbyggda, till exempel skal, armering och fackverk. Material som används i hållfasta och stabila konstruktioner.",
   NIVAER: [
     { intro: "Nivå ett. En ruta viker sig. Sätt ett snedstreck så att det blir två trianglar, och tryck sedan på Testa." },
-    { intro: "Nivå två. Fler rutor. Varje ruta behöver sitt eget snedstreck." },
+    { intro: "Nivå två. Fler rutor. Ge varje ruta ett eget snedstreck." },
     { intro: "Nivå tre. Nu bygger vi ett riktigt fackverk. Alla rutor ska ha ett snedstreck." }
   ],
   RUNDOR: [
@@ -52,12 +52,12 @@ window.STABIL = {
     { niva: 2, cols: 2, rows: 2, givna: [[0, 0, 0], [1, 1, 1]],
       fraga: "Två rutor är klara. Gör klart de andra två.",
       forklaring: "Snedstrecken får sitta åt vilket håll som helst, bara varje ruta får ett. Det är triangeln som gör jobbet." },
-    { niva: 2, cols: 3, rows: 2, givna: [[0, 0, 0], [1, 1, 0], [2, 0, 1], [0, 1, 1]],
-      fraga: "Ett torn med sex rutor. Två rutor saknar snedstreck.",
-      forklaring: "Två öppna rutor räcker för att tornet ska vika sig. Alla sex måste vara triangulerade." },
-    { niva: 2, cols: 2, rows: 2, givna: [[0, 0, 1], [0, 1, 0], [1, 0, 0]],
+    { niva: 2, cols: 4, rows: 1, givna: [[0, 0, 0], [2, 0, 1]],
+      fraga: "En lång balk med fyra rutor. Två saknar snedstreck.",
+      forklaring: "En enda öppen ruta räcker för att balken ska vika sig. Alla fyra måste vara triangulerade." },
+    { niva: 2, cols: 3, rows: 1, givna: [[0, 0, 1], [2, 0, 0]],
       fraga: "Bara en ruta är öppen. Hitta den.",
-      forklaring: "Tre rutor är klara. Den fjärde, nere till höger, behöver sitt snedstreck." },
+      forklaring: "Två rutor är klara. Den i mitten behöver sitt snedstreck, annars viker sig balken där." },
 
     /* ---------- nivå 3 ---------- */
     { niva: 3, cols: 4, rows: 1, givna: [],
@@ -69,9 +69,9 @@ window.STABIL = {
     { niva: 3, cols: 3, rows: 2, givna: [[0, 0, 0], [2, 0, 0]],
       fraga: "Sex rutor, två är klara. Sätt snedstreck i resten.",
       forklaring: "När alla rutor är triangulerade kan ramen bara brista om en del går av – den kan inte vika sig." },
-    { niva: 3, cols: 2, rows: 2, givna: [[0, 0, 0], [1, 0, 1], [0, 1, 1]],
+    { niva: 3, cols: 1, rows: 3, givna: [[0, 0, 0], [0, 2, 1]],
       fraga: "En ruta kvar. Var ska snedstrecket sitta?",
-      forklaring: "Nere till höger. Utan det viker ramen sig just där lasten trycker som mest." },
+      forklaring: "I mitten. Utan det viker tornet sig på mitten, fast de andra våningarna är stadiga." },
     { niva: 3, cols: 3, rows: 2, givna: [[1, 0, 0], [0, 1, 0], [2, 1, 1]],
       fraga: "Sista bygget. Tre rutor saknar snedstreck.",
       forklaring: "Fackverk, armering och skal bygger på samma sak: formen ska leda kraften vidare i trianglar i stället för att böjas." }
